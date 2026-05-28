@@ -1,0 +1,29 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0E1728" />
+      <stop offset="100%" stop-color="#15233C" />
+    </linearGradient>
+    <linearGradient id="shapeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#0EA5E9" />
+    </linearGradient>
+    <filter id="softShadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#000" flood-opacity="0.28" />
+    </filter>
+  </defs>
+
+  <circle cx="60" cy="60" r="56" fill="url(#bgGrad)" />
+  <circle cx="60" cy="60" r="48" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="1.5" />
+  <circle cx="60" cy="60" r="40" fill="rgba(255,255,255,0.04)" />
+
+  <g filter="url(#softShadow)">
+    <path d="M36 74C36 74 44 50 56 50C68 50 76 74 76 74" stroke="url(#shapeGrad)" stroke-width="12" stroke-linecap="round" />
+  </g>
+
+  <path d="M38 72H44C44 72 46 62 52 64C58 66 58 76 58 76H70" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" />
+  <path d="M84 64H90M84 72H90" stroke="#7DD3FC" stroke-width="6" stroke-linecap="round" />
+  <path d="M44 52H56" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" opacity="0.9" />
+
+  <circle cx="60" cy="60" r="56" fill="none" stroke="rgba(255,255,255,0.03)" stroke-width="2" />
+</svg>
